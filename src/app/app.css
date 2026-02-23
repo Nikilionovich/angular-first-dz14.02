@@ -1,0 +1,21 @@
+/* те самый стили ТОЛЬКО ДЛЯ ДАННОГО КОМПОНЕНТА app  */
+
+main {
+  width: 70vw;
+  margin: 0 auto;
+
+  border: 5px dotted red;
+  padding: 10px;
+}
+.box-container {
+  display: flex;
+}
+
+img {
+  max-height: 300px;
+  max-width: 300px;
+
+  display: block;
+  margin: 13px;
+  border-radius: 13px;
+}

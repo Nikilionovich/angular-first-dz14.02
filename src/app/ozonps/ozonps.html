@@ -1,0 +1,43 @@
+<div class="product-card">
+  
+    <!-- Изображение товара -->
+    <div class="product-image">
+      <img [src]="arrimgitem[getRandomInt(0,arrimgitem.length-1)]" />
+      <span class="discount-badge" >-{{ discount }}%</span>
+    </div>
+  
+    <!-- Информация о товаре -->
+    <div class="product-info">
+      
+      <!-- Цены -->
+      <div class="price-block">
+        <span class="current-price">
+          {{ redprice }} ₽
+        </span>
+        <span class="old-price">
+          {{ price  }} ₽
+        </span>
+      </div>
+  
+      <!-- Название товара -->
+      <div class="product-title">{{ arrnameitem[getRandomInt(0,arrnameitem.length-1)] }}</div>
+  
+      <!-- Бейдж Ozon -->
+      <span class="ozon-badge">Ozon</span>
+  
+      <!-- Рейтинг и отзывы -->
+      <div class="rating-block">
+        <span class="stars">★★★★☆</span>
+        <span class="reviews">({{ count }})</span>
+      </div>
+  
+      <!-- Доставка -->
+      <div class="delivery-info">🚚 Завтра, бесплатно</div>
+  
+      <!-- Кнопка в корзину -->
+      <button class="add-to-cart-btn" >
+        В корзину
+      </button>
+      
+    </div>
+  </div>
