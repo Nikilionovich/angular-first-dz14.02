@@ -1,12 +1,5 @@
 /* те самый стили ТОЛЬКО ДЛЯ ДАННОГО КОМПОНЕНТА app  */
 
-main {
-  width: 70vw;
-  margin: 0 auto;
-
-  border: 5px dotted red;
-  padding: 10px;
-}
 .box-container {
   display: flex;
 }
@@ -18,4 +11,15 @@ img {
   display: block;
   margin: 13px;
   border-radius: 13px;
+}
+.lasttask{
+  display: flex;
+  flex-direction: row;
+}
+.filterbutton{
+  border-color: red;
+  border-width: 10px;
+  border-radius: 100px;
+  width: 100px;
+  height: 200px;
 }

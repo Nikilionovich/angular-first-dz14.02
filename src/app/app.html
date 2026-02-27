@@ -1,6 +1,27 @@
-
 <div>
   <app-csgo></app-csgo>
   <app-ozonps></app-ozonps>
-  </div>
+  <app-superman></app-superman>
+   <div class="container">
+        <h2 class="title">Кнопка Фильтр</h2>
+        
+        <!-- Стандартная кнопка -->
+        <button class="filterbutton">
+            <svg class="filter-icon" viewBox="0 0 24 24">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+            </svg>
+            <span>Фильтр</span>
+        </button>
 
+        <br>
+        <div class="lasttask">
+    @for (pick of arr; track $index) {
+    <app-superman ></app-superman>
+      }
+      @empty {
+
+      }
+  </div>
+    </div>
+  
+</div>
